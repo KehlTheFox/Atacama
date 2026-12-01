@@ -1,0 +1,18 @@
+[
+  {
+    "file": "System_instruction.txt",
+    "location": "global",   #Глобальная инструкция для всех чатов.
+    "pin": true,
+    "tags": [
+    ],
+    "ttl_minutes": 1
+  },
+  {
+    "file": "myChat.txt",
+    "location": "<chat_id>", #Пример прикрепления инструкции к определенному чату.
+    "pin": true,
+    "tags": [
+    ],
+    "ttl_minutes": 1
+  }
+]
